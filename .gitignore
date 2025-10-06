@@ -1,0 +1,15 @@
+# Terraform
+*.tfstate
+*.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+*.tfvars   # may contain secrets
+crash.log
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+
+# Docker (if you built images or saved tar files)
+*.tar

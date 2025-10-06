@@ -1,0 +1,28 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraform.lock.hcl
+
+# Local variable and config files
+*.tfvars
+*.tfvars.json
+
+# AWS credentials or secrets
+*.pem
+*.key
+*.env
+
+# System files
+.DS_Store
+Thumbs.db
+*.log
+
+# Python cache (if any)
+__pycache__/
+*.pyc
